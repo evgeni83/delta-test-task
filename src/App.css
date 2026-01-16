@@ -1,0 +1,130 @@
+body {
+  background-color: #fff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+.dashboard-container {
+  width: 100%;
+  max-width: 900px;
+}
+
+.stats-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 5px;
+}
+
+.stats-table th {
+  text-align: left;
+  padding: 15px 20px;
+  color: #6c757d;
+  background-color: #f8f9fa;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.stats-table th:nth-child(2),
+.stats-table th:nth-child(3),
+.stats-table th:nth-child(4) {
+  text-align: right;
+}
+
+.data-row {
+  cursor: pointer;
+}
+
+.data-row .cell-name,
+.data-row .cell-value {
+  transition: background-color 0.2s;
+}
+
+.data-row:hover .cell-name,
+.data-row:hover .cell-value {
+  background-color: lightgoldenrodyellow !important;
+}
+
+.data-row.active {
+  background-color: #f1f3f5;
+}
+
+.cell-name {
+  padding: 15px 20px;
+  font-weight: 500;
+  color: #343a40;
+  background-color: #f4f5f7;
+}
+
+.cell-value {
+  padding: 15px 20px;
+  text-align: right;
+  color: #495057;
+  font-variant-numeric: tabular-nums;
+}
+
+.cell-value.bg-highlight {
+  background-color: #f0f7ff;
+  font-weight: 500;
+  color: #343a40;
+}
+
+.cell-value.bg-status.positive {
+  background-color: #effaf3;
+}
+
+.cell-value.bg-status.negative {
+  background-color: #fff1f0;
+}
+
+.cell-value.bg-reference {
+  background-color: #f6fbf8;
+}
+
+.value-with-change {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 10px;
+}
+
+.percent-pill {
+  font-size: 0.75rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: 700;
+  min-width: 30px;
+  text-align: center;
+}
+
+.percent-pill.positive {
+  background-color: transparent;
+  color: #28a745;
+}
+
+.percent-pill.negative {
+  background-color: transparent;
+  color: #d12b2b;
+}
+
+.percent-pill.neutral {
+  background-color: transparent;
+  color: #6c757d;
+}
+
+.chart-row td {
+  padding: 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.chart-container {
+  padding: 20px;
+  background-color: white;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
